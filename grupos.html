@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupos - Fer 2026</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Archivo de estilos vinculado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-purple-aesthetic">
+
+    <!-- 🔮 El menú flotante se inyecta aquí de manera automática desde el JS -->
+    <div id="fer-nav"></div>
+
+    <!-- Encabezado de la Sección -->
+    <header class="header-internal-fer text-center">
+        <div class="container">
+            <span class="badge-fer mb-2">🏆 Configuración Oficial</span>
+            <h1 class="display-5 fw-bold text-purple-dark m-0">FASE DE GRUPOS (A - L)</h1>
+            <div class="spacer-line-fer mx-auto my-3"></div>
+            
+            <!-- Buscador interactivo -->
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6">
+                    <input type="text" id="group-search" class="form-control search-fer-input text-center" placeholder="🔍 Escribe un país o letra de grupo... (Ej: México o Grupo C)">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor de la Rejilla de Grupos -->
+    <main class="container my-5 pb-5">
+        <div class="row g-4" id="groups-grid">
+            
+            <!-- GRUPO A -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo A</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇲🇽 México</li>
+                        <li class="list-group-item">🇦🇺 Australia</li>
+                        <li class="list-group-item">🇮🇹 Italia</li>
+                        <li class="list-group-item">🇨连 Camerún</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO B -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo B</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇺🇸 Estados Unidos</li>
+                        <li class="list-group-item">🇲🇦 Marruecos</li>
+                        <li class="list-group-item">🇵🇱 Polonia</li>
+                        <li class="list-group-item">🇳🇿 Nueva Zelanda</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO C -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo C</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇨🇦 Canadá</li>
+                        <li class="list-group-item">🇸🇪 Suecia</li>
+                        <li class="list-group-item">🇨🇱 Chile</li>
+                        <li class="list-group-item">🇳🇬 Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO D -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo D</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇫🇷 Francia</li>
+                        <li class="list-group-item">🇰🇷 Corea del Sur</li>
+                        <li class="list-group-item">🇨🇴 Colombia</li>
+                        <li class="list-group-item">🇹🇳 Túnez</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO E -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo E</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇧🇷 Brasil</li>
+                        <li class="list-group-item">🇯🇵 Japón</li>
+                        <li class="list-group-item">🇺🇦 Ucrania</li>
+                        <li class="list-group-item">🇲🇱 Malí</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO F -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo F</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇩🇪 Alemania</li>
+                        <li class="list-group-item">🇪🇨 Ecuador</li>
+                        <li class="list-group-item">🇸🇦 Arabia Saudita</li>
+                        <li class="list-group-item">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Escocia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO G -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo G</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇦🇷 Argentina</li>
+                        <li class="list-group-item">🇮🇷 Irán</li>
+                        <li class="list-group-item">🇷 Rumanía</li>
+                        <li class="list-group-item">🇩🇿 Argelia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO H -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo H</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇪🇸 España</li>
+                        <li class="list-group-item">🇵🇾 Paraguay</li>
+                        <li class="list-group-item">🇨🇦 Jamaica</li>
+                        <li class="list-group-item">🇪🇬 Egipto</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO I -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo I</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra</li>
+                        <li class="list-group-item">🇵🇪 Perú</li>
+                        <li class="list-group-item">🇺🇿 Uzbekistán</li>
+                        <li class="list-group-item">🇬🇭 Ghana</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO J -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo J</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇧🇪 Bélgica</li>
+                        <li class="list-group-item">🇺🇾 Uruguay</li>
+                        <li class="list-group-item">🇶🇦 Catar</li>
+                        <li class="list-group-item">🇿🇦 Sudáfrica</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO K -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo K</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇳🇱 Países Bajos</li>
+                        <li class="list-group-item">🇵🇦 Panamá</li>
+                        <li class="list-group-item">🇨🇳 China</li>
+                        <li class="list-group-item">🇨🇮 Costa de Marfil</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GRUPO L -->
+            <div class="col-xl-3 col-lg-4 col-md-6 group-card-box">
+                <div class="card card-group-fer border-0 shadow-sm">
+                    <div class="card-header-group text-center">Grupo L</div>
+                    <ul class="list-group list-group-flush list-fer-teams">
+                        <li class="list-group-item">🇵🇹 Portugal</li>
+                        <li class="list-group-item">🇨🇷 Costa Rica</li>
+                        <li class="list-group-item">🇦🇺 Irak</li>
+                        <li class="list-group-item">🇸🇳 Senegal</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts Esenciales -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

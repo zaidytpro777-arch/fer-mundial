@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Fer 2026</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Archivo de estilos vinculado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-purple-aesthetic">
+
+    <!-- 🔮 El menú flotante se inyecta aquí de manera automática desde el JS -->
+    <div id="fer-nav"></div>
+
+    <!-- Encabezado de la Sección -->
+    <header class="header-internal-fer text-center">
+        <div class="container">
+            <span class="badge-fer mb-2">✨ Novedades al Instante</span>
+            <h1 class="display-5 fw-bold text-purple-dark m-0">NOTICIAS MUNDIALISTAS</h1>
+            <div class="spacer-line-fer mx-auto my-3"></div>
+        </div>
+    </header>
+
+    <!-- Contenedor de Notas Informativas -->
+    <main class="container my-5">
+        <div class="row g-4 justify-content-center">
+            
+            <!-- Noticia 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card card-news-fer border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <span class="badge-news-category">Tendencia</span><br>
+                        <span class="news-date">📅 Junio, 2026</span>
+                        <h4 class="news-title mt-2">¡Reveladas las canciones oficiales del torneo!</h4>
+                        <p class="news-excerpt text-muted small">Se han presentado los temas musicales que sonarán en cada uno de los estadios del certamen norteamericano...</p>
+                        
+                        <!-- Bloque oculto que abrirá jQuery -->
+                        <div class="news-full-content mt-3 text-secondary small" style="display: none;">
+                            <hr class="border-purple-light">
+                            Grandes artistas globales colaboraron en un álbum especial que captura la energía festiva de los tres países anfitriones. Las canciones ya se encuentran disponibles en todas las plataformas digitales de streaming.
+                        </div>
+                        
+                        <button class="btn btn-fer-news-toggle w-100 mt-3">Leer más ✨</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Noticia 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card card-news-fer border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <span class="badge-news-category">Sedes</span><br>
+                        <span class="news-date">📅 Junio, 2026</span>
+                        <h4 class="news-title mt-2">Estadio Azteca estrena iluminación inteligente</h4>
+                        <p class="news-excerpt text-muted small">El histórico coloso de la Ciudad de México completó su fase de pruebas para el innovador sistema de luces externas...</p>
+                        
+                        <!-- Bloque oculto que abrirá jQuery -->
+                        <div class="news-full-content mt-3 text-secondary small" style="display: none;">
+                            <hr class="border-purple-light">
+                            La nueva tecnología LED interactiva permitirá proyectar una aurora de tonalidades vibrantes sobre la fachada exterior cada vez que caiga un gol durante los partidos de la Copa del Mundo. ¡Un espectáculo visual sin precedentes!
+                        </div>
+                        
+                        <button class="btn btn-fer-news-toggle w-100 mt-3">Leer más ✨</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Noticia 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card card-news-fer border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <span class="badge-news-category">Selecciones</span><br>
+                        <span class="news-date">📅 Mayo, 2026</span>
+                        <h4 class="news-title mt-2">La Selección Mexicana inicia su concentración</h4>
+                        <p class="news-excerpt text-muted small">Los elementos convocados por el cuerpo técnico han arribado a las instalaciones del CAR para comenzar entrenamientos...</p>
+                        
+                        <!-- Bloque oculto que abrirá jQuery -->
+                        <div class="news-full-content mt-3 text-secondary small" style="display: none;">
+                            <hr class="border-purple-light">
+                            Con un ambiente inmejorable y prácticas enfocadas en dinámicas de posesión y velocidad, el combinado nacional se declara listo para encarar la presión local y buscar un debut perfecto ante su afición.
+                        </div>
+                        
+                        <button class="btn btn-fer-news-toggle w-100 mt-3">Leer más ✨</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts Esenciales -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,466 @@
+/* ===================================================
+   1. ESTILOS GENERALES Y PALETA LILA (AESTHETIC)
+   =================================================== */
+body.bg-purple-aesthetic {
+    background-color: #f3f0ff; /* Fondo lila pastel */
+    font-family: 'Poppins', sans-serif;
+    color: #581c87;
+    overflow-x: hidden;
+}
+
+.text-purple-dark { color: #3b0764; }
+.border-purple-light { border-color: #f3e8ff !important; }
+
+.spacer-line-fer {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(45deg, #9333ea, #c084fc);
+    border-radius: 2px;
+}
+
+/* ===================================================
+   2. NAVBAR TIPO PASTILLA DE CRISTAL FLOTANTE
+   =================================================== */
+.navbar-fer-pill {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    max-width: 920px;
+    margin: 20px auto; 
+    border-radius: 40px; 
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    box-shadow: 0 12px 30px rgba(147, 51, 234, 0.08);
+    padding: 6px 24px;
+}
+
+.navbar-brand-fer {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    color: #9333ea;
+    text-decoration: none;
+    font-size: 1.25rem;
+}
+
+.nav-link-fer {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #a855f7;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link-fer:hover, .nav-link-fer.active {
+    background-color: #9333ea;
+    color: #ffffff !important;
+}
+
+.custom-fer-toggler { border: none !important; }
+.custom-fer-toggler:focus { box-shadow: none !important; }
+
+/* ===================================================
+   3. HERO BANNER PRINCIPAL (INDEX)
+   =================================================== */
+.hero-fer {
+    position: relative;
+    padding: 150px 20px 80px 20px;
+    background: linear-gradient(135deg, #f3e8ff 0%, #fae8ff 100%);
+    overflow: hidden;
+}
+
+.main-title-fer {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    background: linear-gradient(45deg, #581c87, #d8b4fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle-fer {
+    color: #6b21a8;
+    max-width: 650px;
+    font-size: 1.05rem;
+}
+
+.badge-fer {
+    background-color: rgba(147, 51, 234, 0.1);
+    color: #9333ea;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    display: inline-block;
+}
+
+.btn-fer-magic {
+    background: linear-gradient(45deg, #9333ea, #c084fc);
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(147, 51, 234, 0.25);
+    transition: all 0.2s;
+}
+
+.btn-fer-magic:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(147, 51, 234, 0.35);
+    color: white;
+}
+
+.card-fer-popup {
+    background-color: #ffffff;
+    max-width: 520px;
+    padding: 16px;
+    border-radius: 16px;
+    border: 2px dashed #d8b4fe;
+}
+
+.card-fer {
+    background-color: #ffffff;
+    border-radius: 24px !important;
+    transition: transform 0.3s ease;
+}
+.card-fer:hover { transform: translateY(-5px); }
+
+.icon-fer {
+    font-size: 2.2rem;
+    background-color: #f5f3ff;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.btn-fer-outline {
+    border: 2px solid #9333ea;
+    color: #9333ea;
+    font-weight: 600;
+    border-radius: 14px;
+    padding: 8px;
+    transition: all 0.2s;
+}
+.btn-fer-outline:hover {
+    background-color: #9333ea;
+    color: white;
+}
+
+.sphere-decor-1, .sphere-decor-2 {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(216, 180, 254, 0.25);
+    border-radius: 50%;
+    filter: blur(60px);
+}
+.sphere-decor-1 { top: -60px; left: -60px; }
+.sphere-decor-2 { bottom: -60px; right: -60px; }
+
+/* ===================================================
+   4. PÁGINAS INTERNAS (ESTILOS COMUNES)
+   =================================================== */
+.header-internal-fer {
+    padding-top: 140px;
+    padding-bottom: 10px;
+}
+
+/* ===================================================
+   5. SECCIÓN: NOTICIAS
+   =================================================== */
+.card-news-fer {
+    background-color: #ffffff;
+    border-radius: 24px !important;
+    transition: all 0.3s ease;
+}
+.card-news-fer:hover {
+    box-shadow: 0 15px 35px rgba(147, 51, 234, 0.08) !important;
+    transform: translateY(-3px);
+}
+
+.badge-news-category {
+    display: inline-block;
+    background-color: #f3e8ff;
+    color: #9333ea;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 30px;
+    margin-bottom: 8px;
+}
+
+.news-date {
+    font-size: 0.8rem;
+    color: #a855f7;
+    font-weight: 500;
+}
+
+.news-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #3b0764;
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.btn-fer-news-toggle {
+    background-color: transparent;
+    border: 2px solid #d8b4fe;
+    color: #9333ea;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 8px;
+    border-radius: 14px;
+    transition: all 0.25s ease;
+}
+.btn-fer-news-toggle:hover {
+    background-color: #9333ea;
+    border-color: #9333ea;
+    color: white;
+}
+
+/* ===================================================
+   6. SECCIÓN: FASE DE GRUPOS
+   =================================================== */
+.search-fer-input {
+    background-color: #ffffff !important;
+    border: 2px solid #d8b4fe !important;
+    border-radius: 30px;
+    padding: 12px 20px;
+    color: #581c87;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(147, 51, 234, 0.04);
+    transition: all 0.3s ease;
+}
+.search-fer-input:focus {
+    border-color: #9333ea !important;
+    box-shadow: 0 4px 20px rgba(147, 51, 234, 0.15) !important;
+}
+
+.card-group-fer {
+    background-color: #ffffff;
+    border-radius: 20px !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-group-fer:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(147, 51, 234, 0.08) !important;
+}
+
+.card-header-group {
+    background: linear-gradient(135deg, #9333ea 0%, #c084fc 100%);
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    padding: 12px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.list-fer-teams .list-group-item {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: #4a148c;
+    padding: 12px 20px;
+    background-color: transparent;
+    border-bottom: 1px solid #f3e8ff;
+}
+.list-fer-teams .list-group-item:last-child { border-bottom: none; }
+
+/* ===================================================
+   7. SECCIÓN: ESTADIOS
+   =================================================== */
+.btn-fer-filter {
+    background-color: #ffffff;
+    color: #9333ea;
+    border: 2px solid #d8b4fe;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 22px;
+    border-radius: 30px;
+    transition: all 0.25s ease;
+}
+.btn-fer-filter:hover, .btn-fer-filter.active {
+    background: linear-gradient(45deg, #9333ea, #c084fc);
+    color: #ffffff !important;
+    border-color: #9333ea;
+    box-shadow: 0 6px 15px rgba(147, 51, 234, 0.2);
+}
+
+.card-stadium-fer {
+    background-color: #ffffff;
+    border-radius: 24px !important;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.card-stadium-fer:hover { transform: translateY(-4px); }
+
+.stadium-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #3b0764;
+    font-size: 1.25rem;
+}
+
+.stadium-badge-country {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 6px 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-align: center;
+}
+.badge-mex { background: linear-gradient(90deg, #059669, #10b981); }
+.badge-usa { background: linear-gradient(90deg, #1d4ed8, #3b82f6); }
+.badge-can { background: linear-gradient(90deg, #b91c1c, #ef4444); }
+
+/* ===================================================
+   8. SECCIÓN: TOP JUGADORES (CON IMÁGENES)
+   =================================================== */
+.card-player-fer {
+    background-color: #ffffff;
+    border-radius: 24px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-player-fer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(147, 51, 234, 0.06) !important;
+}
+
+/* Contenedor circular de la foto */
+.player-img-wrap {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #f3e8ff;
+    box-shadow: 0 4px 10px rgba(147, 51, 234, 0.15);
+}
+
+/* Configuración de la imagen */
+.player-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.card-player-fer:hover .player-img {
+    transform: scale(1.1); /* Zoom sutil en hover */
+}
+
+.badge-player-team {
+    background-color: #f5f3ff;
+    color: #7c3aed;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 20px;
+}
+
+.player-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    color: #3b0764;
+    font-size: 1.3rem;
+}
+
+.player-position {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.player-stats-box {
+    background-color: #faf5ff;
+    border: 1px solid #f3e8ff;
+    border-radius: 16px;
+    color: #581c87;
+}
+
+.btn-fer-stats {
+    background-color: transparent;
+    border: 2px solid #d8b4fe;
+    color: #9333ea;
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 9px;
+    border-radius: 14px;
+    transition: all 0.25s ease;
+}
+.btn-fer-stats:hover {
+    background-color: #9333ea;
+    border-color: #9333ea;
+    color: #ffffff;
+}
+
+/* ===================================================
+   9. SECCIÓN: QUINIELA / APUESTAS (PROYECTO FER 2026)
+   =================================================== */
+.card-match-fer {
+    background-color: #ffffff;
+    border-radius: 18px !important;
+    transition: transform 0.2s ease;
+}
+.card-match-fer:hover {
+    transform: scale(1.01);
+}
+
+.bg-purple-light {
+    background-color: #f3e8ff !important;
+}
+
+/* Botones de predicción (Local, Empate, Visitante) */
+.btn-fer-pick {
+    background-color: #faf5ff;
+    border: 2px solid #e9d5ff;
+    color: #7c3aed;
+    font-weight: 700;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+.btn-fer-pick:hover {
+    background-color: #f3e8ff;
+    border-color: #c084fc;
+}
+.btn-fer-pick.selected {
+    background: linear-gradient(45deg, #9333ea, #c084fc);
+    border-color: #9333ea;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(147, 51, 234, 0.2);
+}
+
+/* El boleto flotante de la derecha */
+.card-ticket-fer {
+    background-color: #ffffff;
+    border-radius: 24px !important;
+    overflow: hidden;
+}
+
+.ticket-header {
+    background: linear-gradient(135deg, #3b0764 0%, #581c87 100%);
+    color: #ffffff;
+    padding: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ticket-item-row {
+    background-color: #faf5ff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border-left: 4px solid #9333ea;
+    font-size: 0.85rem;
+    animation: fadeIn 0.3s ease;
+}

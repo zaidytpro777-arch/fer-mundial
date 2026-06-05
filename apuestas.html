@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predicciones - Fer 2026</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Archivo de estilos vinculado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-purple-aesthetic">
+
+    <!-- 🔮 El menú flotante se inyecta aquí de manera automática desde el JS -->
+    <div id="fer-nav"></div>
+
+    <!-- Encabezado de la Sección -->
+    <header class="header-internal-fer text-center">
+        <div class="container">
+            <span class="badge-fer mb-2">🔮 Multiplica tu Fe</span>
+            <h1 class="display-5 fw-bold text-purple-dark m-0">SIMULADOR DE QUINIELA</h1>
+            <div class="spacer-line-fer mx-auto my-3"></div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container my-5 pb-5">
+        <div class="row g-4">
+            
+            <!-- Columna Izquierda: Los Partidos -->
+            <div class="col-lg-8">
+                <h3 class="fw-bold text-purple-dark mb-4">✨ Elige tus Resultados</h3>
+                
+                <!-- Partido 1 -->
+                <div class="card card-match-fer border-0 shadow-sm p-4 mb-3" data-match="1">
+                    <div class="row align-items-center text-center">
+                        <div class="col-md-4 fw-bold text-purple-dark">🇲🇽 México</div>
+                        <div class="col-md-4 my-2 my-md-0">
+                            <span class="badge bg-purple-light text-purple-dark px-3 py-1 mb-2">Inaugural</span>
+                            <div class="d-flex justify-content-center gap-2">
+                                <button class="btn btn-fer-pick" data-pick="México">L</button>
+                                <button class="btn btn-fer-pick" data-pick="Empate">E</button>
+                                <button class="btn btn-fer-pick" data-pick="Italia">V</button>
+                            </div>
+                        </div>
+                        <div class="col-md-4 fw-bold text-purple-dark">🇮🇹 Italia</div>
+                    </div>
+                </div>
+
+                <!-- Partido 2 -->
+                <div class="card card-match-fer border-0 shadow-sm p-4 mb-3" data-match="2">
+                    <div class="row align-items-center text-center">
+                        <div class="col-md-4 fw-bold text-purple-dark">🇺🇸 Estados Unidos</div>
+                        <div class="col-md-4 my-2 my-md-0">
+                            <span class="badge bg-purple-light text-purple-dark px-3 py-1 mb-2">Grupo B</span>
+                            <div class="d-flex justify-content-center gap-2">
+                                <button class="btn btn-fer-pick" data-pick="E.U.A.">L</button>
+                                <button class="btn btn-fer-pick" data-pick="Empate">E</button>
+                                <button class="btn btn-fer-pick" data-pick="Marruecos">V</button>
+                            </div>
+                        </div>
+                        <div class="col-md-4 fw-bold text-purple-dark">🇲🇦 Marruecos</div>
+                    </div>
+                </div>
+
+                <!-- Partido 3 -->
+                <div class="card card-match-fer border-0 shadow-sm p-4" data-match="3">
+                    <div class="row align-items-center text-center">
+                        <div class="col-md-4 fw-bold text-purple-dark">🇧🇷 Brasil</div>
+                        <div class="col-md-4 my-2 my-md-0">
+                            <span class="badge bg-purple-light text-purple-dark px-3 py-1 mb-2">Grupo E</span>
+                            <div class="d-flex justify-content-center gap-2">
+                                <button class="btn btn-fer-pick" data-pick="Brasil">L</button>
+                                <button class="btn btn-fer-pick" data-pick="Empate">E</button>
+                                <button class="btn btn-fer-pick" data-pick="Japón">V</button>
+                            </div>
+                        </div>
+                        <div class="col-md-4 fw-bold text-purple-dark">🇯🇵 Japón</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: El Boleto Digital de Predicciones -->
+            <div class="col-lg-4">
+                <div class="card card-ticket-fer border-0 shadow position-sticky" style="top: 110px;">
+                    <div class="ticket-header text-center">
+                        <h4>🎟️ TU BOLETO</h4>
+                        <p class="small mb-0 text-white-50">Mundial 2026</p>
+                    </div>
+                    <div class="card-body p-4">
+                        <!-- Lista de selecciones inyectadas por jQuery -->
+                        <div id="ticket-choices" class="mb-4">
+                            <p class="text-muted text-center small my-3" id="empty-ticket-msg">Aún no has seleccionado ninguna predicción.</p>
+                        </div>
+                        
+                        <hr class="border-purple-light">
+                        
+                        <!-- Input de simulación de puntos de fe -->
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-purple-dark">🔥 Puntos de Fe a asignar:</label>
+                            <input type="number" id="faith-points" class="form-control text-center" value="100" min="10">
+                        </div>
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="small fw-semibold">Multiplicador Estrellas:</span>
+                            <span class="badge bg-purple-dark" id="ticket-multiplier">x0.0</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <span class="fw-bold">Premio Potencial:</span>
+                            <span class="fw-bold text-success fs-5" id="ticket-reward">0 Pts</span>
+                        </div>
+                        
+                        <button class="btn btn-fer-magic w-100 py-2.5" id="btn-submit-ticket">🔮 Enviar Predicción</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts Esenciales -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
